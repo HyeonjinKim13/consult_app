@@ -35,6 +35,13 @@ ACTION_TYPES = {
 }
 ACTION_BLANK = "조치유형_공란"
 
+# 위반유형별 '세부 사유' 열 (데이터에 세부 분류가 있는 유형만)
+# ※ 표시기준 위반(V3)·제조·판매 등 금지 위반(V4)은 원본 데이터에 세부 분류 열이 없습니다.
+DETAIL_COLUMNS = {
+    "violation_V1": "violation_V1_detail",
+    "violation_V2": "violation_V2_detail",
+}
+
 # 품목 선택 목록에서 뺄 대분류·중분류 (시안 기준). 필요하면 여기만 고치세요.
 EXCLUDED_GROUPS = ["살생물제", "타법 이관"]
 EXCLUDED_TYPES = ["세부 품목 미확정"]
@@ -154,3 +161,32 @@ def find_overlaps(chemical_table, names):
        영문명·약어·동의어 연결은 이후 단계에서 추가합니다."""
     submitted = {normalize(n) for n in names}
     return [chem for chem in chemical_table["물질명"] if normalize(chem) in submitted]
+
+
+def violation_detail(records, vtype_col):
+    """'위반유형별 세부내용' 화면에 필요한 숫자를 한 번에 만듭니다.
+    모든 숫자는 '선택한 위반유형이 기재된 기록'(= base) 하나를 기준으로 계산합니다.
+    → 메뉴를 바꾸면 건수·행정조치·세부 사유가 모두 같은 선택값으로 바뀝니다.
+
+    돌려주는 값 (사전)
+      name        : 위반유형 이름
+      base        : 이 유형이 기재된 기록 수 (분모)
+      total       : 품목 전체 기록 수
+      actions     : 행정조치별 건수 표 (분모 = base)
+      blank       : 조치 정보가 공란인 기록 수 (분모 = base)
+      details     : 세부 사유별 건수 표. 세부 분류 열이 없는 유형이면 None
+    """
+    sub = records[records[vtype_col] == "O"]
+    detail_col = DETAIL_COLUMNS.get(vtype_col)
+    details = None
+    if detail_col is not None:
+        counts = sub[detail_col].fillna("세부사유 미상").value_counts()
+        details = counts.rename_axis("구분").reset_index(name="건수")
+    return {
+        "name": VIOLATION_TYPES[vtype_col],
+        "base": len(sub),
+        "total": len(records),
+        "actions": action_counts(sub),
+        "blank": count_yes(sub, ACTION_BLANK),
+        "details": details,
+    }
