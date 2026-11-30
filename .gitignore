@@ -1,0 +1,11 @@
+# API 키가 들어갈 파일 — 절대 GitHub에 올리지 않음
+.streamlit/secrets.toml
+
+# 실제 접수서류·업로드 파일
+*.pdf
+uploads/
+
+# 파이썬 실행 부산물·가상환경
+__pycache__/
+.venv/
+venv/
