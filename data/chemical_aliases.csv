@@ -1,0 +1,584 @@
+﻿chemical_id,alias
+C001,폴리헥사메틸렌구아니딘
+C001,Polyhexamethylene guanidine
+C001,PHMG
+C001,폴리헥사메틸렌구아니딘(PHMG)
+C002,염화에톡시에틸구아니딘
+C002,PGH
+C002,염화에톡시에틸구아니딘(PGH)
+C003,폴리(헥사메틸렌비구아니드)하이드로클로라이드
+C003,Poly(hexamethylene biguanide) hydrochloride
+C003,PHMB
+C003,폴리헥사메틸렌비구아니드 염산염
+C003,폴리(헥사메틸렌비구아니드)하이드로클로라이드(PHMB)
+C004,메틸이소티아졸리논
+C004,Methylisothiazolinone
+C004,MIT
+C004,메틸이소티아졸리논(MIT)
+C005,5-클로로메틸이소티아졸리논
+C005,5-Chloro-2-methylisothiazolin-3-one
+C005,CMIT
+C005,클로로메틸이소티아졸리논
+C005,5-클로로메틸이소티아졸리논(CMIT)
+C006,염화벤잘코늄류
+C006,Benzalkonium chlorides
+C006,염화벤잘코늄류(5)
+C007,이염화이소시아눌산나트륨
+C007,Sodium dichloroisocyanurate
+C007,NaDCC
+C007,디클로로이소시아누르산나트륨
+C007,이염화이소시아눌산나트륨(NaDCC)
+C008,잔류성오염물질
+C008,잔류성오염물질 관리법 등 관련 법령에서 사용을 금지하고 있는 물질
+C009,차아염소산류
+C010,비소 및 그 화합물
+C010,Arsenic and its compounds
+C011,테트라클로로에틸렌
+C011,Tetrachloroethylene
+C011,퍼클로로에틸렌
+C012,트리클로로에틸렌
+C012,Trichloroethylene
+C013,염화비닐
+C013,Vinyl chloride
+C013,클로로에틸렌
+C014,디클로로메탄
+C014,Dichloromethane
+C014,염화메틸렌
+C015,납 및 그 화합물
+C015,Lead and its compounds
+C016,브롬화에틸
+C016,Ethyl bromide
+C016,브로모에탄
+C017,노닐페놀류
+C017,Nonylphenols
+C018,미세플라스틱
+C018,Microplastics
+C018,미세플라스틱(4)
+C019,"1,3-부타디엔"
+C019,"1,3-Butadiene"
+C020,폼알데하이드
+C020,Formaldehyde
+C020,포름알데히드
+C021,벤젠
+C021,Benzene
+C022,염산
+C022,Hydrochloric acid
+C023,황산
+C023,Sulfuric acid
+C024,수산화나트륨
+C024,Sodium hydroxide
+C025,수산화칼륨
+C025,Potassium hydroxide
+C026,"1,2-디클로로프로판"
+C026,"1,2-Dichloropropane"
+C027,1-메톡시-2-프로판올
+C027,1-Methoxy-2-propanol
+C027,프로필렌글리콜 모노메틸에테르
+C028,산화세륨
+C028,Cerium oxide
+C029,다이에탄올아민
+C029,Diethanolamine
+C029,DEA
+C029,디에탄올아민
+C030,프로필렌글리콜
+C030,Propylene glycol
+C030,"1,2-프로판디올"
+C031,개미산
+C031,Formic acid
+C031,포름산
+C032,메탄올
+C032,Methanol
+C032,메틸알코올
+C033,2-프로판올
+C033,2-Propanol
+C033,IPA
+C033,아이소프로필알코올
+C033,이소프로판올
+C034,아세톤
+C034,Acetone
+C035,나프탈렌
+C035,Naphthalene
+C036,벤질알코올
+C036,Benzyl alcohol
+C037,에틸렌글리콜
+C037,Ethylene glycol
+C037,"1,2-에탄디올"
+C038,글루타르알데하이드
+C038,Glutaraldehyde
+C038,글루타르알데히드
+C039,살리실산메틸
+C039,Methyl salicylate
+C040,벤조산벤질
+C040,Benzyl benzoate
+C041,모노에탄올아민
+C041,Monoethanolamine
+C041,MEA
+C041,에탄올아민
+C042,o-자일렌
+C042,o-Xylene
+C042,"1,2-디메틸벤젠"
+C043,m-자일렌
+C043,m-Xylene
+C043,"1,3-디메틸벤젠"
+C044,p-자일렌
+C044,p-Xylene
+C044,"1,4-디메틸벤젠"
+C045,"1,2-벤즈이소티아졸-3(2H)-온"
+C045,"1,2-Benzisothiazol-3(2H)-one"
+C045,BIT
+C045,벤즈이소티아졸리논
+C045,"1,2-벤즈이소티아졸-3(2H)-온(BIT)"
+C046,트리클로산
+C046,Triclosan
+C047,염화디데실디메틸암모늄
+C047,Didecyldimethylammonium chloride
+C047,DDAC
+C006,염화벤잘코늄류(9)
+C048,2-옥틸-3(2H)-이소티아졸론
+C048,2-Octyl-3(2H)-isothiazolone
+C048,OIT
+C048,옥틸이소티아졸리논
+C048,2-옥틸-3(2H)-이소티아졸론(OIT)
+C049,다이프로필렌글리콜메틸에테르
+C049,Dipropylene glycol methyl ether
+C049,DPM
+C049,다이프로필렌 글리콜메틸에테르
+C050,2-부톡시에탄올
+C050,2-Butoxyethanol
+C050,부틸셀로솔브
+C050,Butyl cellosolve
+C050,2-부톡시에탄올(부틸셀로솔브)
+C051,에탄올
+C051,Ethanol
+C051,에틸알코올
+C052,3-요오드-2-프로핀일 뷰틸 카바민산
+C052,Iodopropynyl butylcarbamate
+C052,IPBC
+C052,3-Iodo-2-propynyl butylcarbamate
+C052,3-요오드-2-프로핀일 뷰틸 카바민산(IPBC)
+C053,펜에탄올
+C053,Phenethyl alcohol
+C053,2-페닐에탄올
+C053,2-Phenylethanol
+C054,"2,6-다이-터트-뷰틸-p-크레졸"
+C054,"2,6-Di-tert-butyl-p-cresol"
+C054,BHT
+C054,Butylated hydroxytoluene
+C054,부틸화하이드록시톨루엔
+C055,트리에탄올아민
+C055,Triethanolamine
+C055,TEA
+C056,과산화수소
+C056,Hydrogen peroxide
+C057,모르폴린
+C057,Morpholine
+C058,에틸렌다이아민테트라아세트산
+C058,Ethylenediaminetetraacetic acid
+C058,EDTA
+C058,에틸렌디아민테트라아세트산
+C059,글리옥살
+C059,Glyoxal
+C060,산화에틸렌
+C060,Ethylene oxide
+C060,에틸렌옥사이드
+C061,벤조산
+C061,Benzoic acid
+C062,플루오르화 수소
+C062,Hydrogen fluoride
+C062,HF
+C062,불화수소
+C063,소듐 피리싸이온
+C063,Sodium pyrithione
+C063,피리티온나트륨
+C064,아연 피리싸이온
+C064,Zinc pyrithione
+C064,ZPT
+C064,피리티온아연
+C065,클로로벤젠
+C065,Chlorobenzene
+C066,2-메톡시에탄올
+C066,2-Methoxyethanol
+C066,메틸셀로솔브
+C005,Chloromethylisothiazolinone
+C067,아크릴산
+C067,Acrylic acid
+C068,이산화염소
+C068,Chlorine dioxide
+C068,이산화염소(10)
+C069,디아졸리디닐우레아
+C069,Diazolidinyl urea
+C070,브로노폴
+C070,Bronopol
+C070,"2-Bromo-2-nitropropane-1,3-diol"
+C070,"2-브로모-2-니트로프로판-1,3-디올"
+C071,글리세롤
+C071,Glycerol
+C071,글리세린
+C071,Glycerin
+C072,"에틸렌디아민테트라아세트산, 사나트륨염"
+C072,Tetrasodium ethylenediaminetetraacetate
+C072,EDTA-4Na
+C072,"에틸렌디아민테트라 아세트산, 사나트륨염"
+C072,"에틸렌디아민 테트라 아세트산, 사나트륨염"
+C072,Tetrasodium EDTA
+C073,살리실산
+C073,Salicylic acid
+C074,구연산
+C074,Citric acid
+C074,시트르산
+C075,메틸파라벤
+C075,Methylparaben
+C075,Methyl 4-hydroxybenzoate
+C076,염화헥사데실트리메틸암모늄
+C076,Hexadecyltrimethylammonium chloride
+C076,CTAC
+C076,Cetyltrimethylammonium chloride
+C076,염화세틸트리메틸암모늄
+C077,탄산수소나트륨
+C077,Sodium bicarbonate
+C077,Sodium hydrogen carbonate
+C077,중탄산나트륨
+C078,디에틸렌 글라이콜 모노-N-뷰틸 에테르
+C078,Diethylene glycol monobutyl ether
+C078,디에틸렌 글리콜 모노뷰틸 에테르
+C078,2-(2-Butoxyethoxy)ethanol
+C079,붕사
+C079,Borax
+C079,보락스
+C079,붕사(보락스)
+C080,제올라이트
+C080,Zeolites
+C081,"N1-(3-아미노프로필)-N1-도데실-1,3-프로판디아민"
+C081,"N1-(3-Aminopropyl)-N1-dodecylpropane-1,3-diamine"
+C082,염화디옥틸다이메틸암모늄
+C082,Dioctyldimethylammonium chloride
+C083,이산화규소
+C083,Silicon dioxide
+C083,실리카
+C083,Silica
+C084,아질산나트륨
+C084,Sodium nitrite
+C085,인산
+C085,Phosphoric acid
+C085,Orthophosphoric acid
+C086,구리 및 그 화합물
+C086,Copper and its compounds
+C087,은 및 그 화합물
+C087,Silver and its compounds
+C088,"2,2-디브로모-3-니트릴로프로피온아미드"
+C088,"2,2-Dibromo-3-nitrilopropionamide"
+C088,DBNPA
+C088,"2,2-Dibromo-2-cyanoacetamide"
+C089,이산화티타늄
+C089,Titanium dioxide
+C089,티타늄디옥사이드
+C090,다이프로필렌 글리콜 노말-부틸 에테르
+C090,Dipropylene glycol n-butyl ether
+C090,DPnB
+C091,3-메톡시-3-메틸-1-부탄올
+C091,3-Methoxy-3-methyl-1-butanol
+C091,MMB
+C092,산화아연
+C092,Zinc oxide
+C021,벤젠(6)
+C093,메틸피롤리디논
+C094,제라니올
+C094,Geraniol
+C094,게라니올
+C018,미세플라스틱(2)
+C095,전인산염
+C096,머스크 케톤
+C096,Musk ketone
+C096,머스크케톤
+C097,"1,2-이염화에탄"
+C097,"1,2-Dichloroethane"
+C097,"1,2-디클로로에탄"
+C097,에틸렌디클로라이드
+C098,테트라아세틸에틸렌다이아민
+C098,Tetraacetylethylenediamine
+C098,TAED
+C098,테트라아세틸에틸렌디아민
+C056,과산화수소(4)
+C099,카드뮴 및 그 화합물
+C099,Cadmium and its compounds
+C100,수은 및 그 화합물
+C100,Mercury and its compounds
+C101,알킬페놀에톡실레이트계
+C101,Alkylphenol ethoxylates
+C101,APEOs
+C101,알킬페놀 에톡실레이트류
+C102,알킬페놀계
+C102,Alkylphenols
+C102,알킬페놀류
+C103,디알킬(C12-C18)디메틸염화암모늄계
+C103,Dialkyl(C12-C18)dimethylammonium chlorides
+C104,형광증백제
+C104,Fluorescent whitening agents
+C104,형광표백제
+C105,파라벤류
+C105,Parabens
+C105,파라벤류(3)
+C106,2-페녹시에탄올
+C106,2-Phenoxyethanol
+C106,페녹시에탄올
+C004,메틸이소티아졸리논(MIT)(4)
+C005,5-Chloromethylisothiazolinone
+C005,5-클로로메틸이소티아졸리논(CMIT)(4)
+C107,리모넨
+C107,Limonene
+C107,리모넨(5)
+C108,"1,4-다이옥세인"
+C108,"1,4-Dioxane"
+C108,"1,4-디옥산"
+C108,"1,4-다이옥산"
+C109,프로피온알데하이드
+C109,Propionaldehyde
+C109,프로판알
+C109,프로피온알데히드
+C110,트리페닐주석화합물
+C110,Triphenyltin compounds
+C110,TPT
+C110,트리페닐주석화합물(TPT)
+C111,트리부틸주석화합물
+C111,Tributyltin compounds
+C111,TBT
+C111,트리부틸주석화합물(TBT)
+C112,디메틸포름아미드
+C112,Dimethylformamide
+C112,DMF
+C112,"N,N-디메틸포름아미드"
+C113,아세트알데하이드
+C113,Acetaldehyde
+C113,아세트알데히드
+C113,에탄알
+C114,망간 및 그 화합물
+C114,Manganese and its compounds
+C115,지르코늄 및 그 화합물
+C115,Zirconium and its compounds
+C116,비스(2-에틸헥실)프탈레이트
+C116,Bis(2-ethylhexyl) phthalate
+C116,DEHP
+C116,비스(2-에틸헥실) 프탈레이트
+C116,디(2-에틸헥실)프탈레이트
+C116,비스(2-에틸헥실) 프탈레이트(DEHP)
+C117,프로필알코올
+C117,Propyl alcohol
+C118,1-헥사데칸올
+C118,1-Hexadecanol
+C118,세틸알코올
+C119,2-(2-메톡시에톡시)에탄올
+C119,2-(2-Methoxyethoxy)ethanol
+C119,디에틸렌글리콜 모노메틸에테르
+C120,"1,4-디클로로벤젠"
+C120,"1,4-Dichlorobenzene"
+C120,p-디클로로벤젠
+C006,염화 벤잘코늄류
+C006,염화벤잘코늄류(6)
+C074,구연산(7)
+C068,이산화염소(8)
+C121,니켈 및 그 화합물
+C121,Nickel and its compounds
+C122,디부틸프탈레이트
+C122,Dibutyl phthalate
+C122,DBP
+C122,디부틸 프탈레이트
+C006,염화벤잘코늄류(7)
+C123,프로피코나졸
+C123,Propiconazole
+C116,디에틸헥실 프탈레이트
+C116,비스(2-에틸헥실)프탈레이트(DEHP)
+C124,알파-아이소메틸아이오논
+C124,Alpha-isomethyl ionone
+C125,부틸페닐메틸프로피오날
+C125,Butylphenyl methylpropional
+C125,리리알
+C125,Lilial
+C126,퍼메트린
+C126,Permethrin
+C127,톨루엔 디이소시안산
+C127,Toluene diisocyanate
+C127,TDI
+C127,톨루엔 디이소시아네이트
+C128,유기수은화합물
+C128,Organomercury compounds
+C128,유기 수은 화합물
+C129,아크릴로니트릴
+C129,Acrylonitrile
+C130,클로로포름
+C130,Chloroform
+C130,트리클로로메탄
+C131,톨루엔
+C131,Toluene
+C132,하이드로퀴논
+C132,Hydroquinone
+C132,하이드로퀴논(3)
+C129,아크릴로니트릴(3)
+C013,염화비닐(4)
+C133,에피클로로히드린
+C133,Epichlorohydrin
+C134,알루미늄 및 그 화합물
+C134,Aluminium and its compounds
+C135,프로필렌글리콜메틸에테르아세테이트
+C135,Propylene glycol methyl ether acetate
+C135,PGMEA
+C136,1-도데칸올
+C136,1-Dodecanol
+C136,라우릴알코올
+C137,"1,2,4-트라이메틸벤젠"
+C137,"1,2,4-Trimethylbenzene"
+C137,"1,2,4-트라이메틸벤젠(2)"
+C138,"1,3,5-트라이메틸벤젠"
+C138,"1,3,5-Trimethylbenzene"
+C138,메시틸렌
+C138,"1,3,5-트라이메틸벤젠(2)"
+C139,리튬 및 그 화합물
+C139,Lithium and its compounds
+C139,리튬 및 그 화합물(3)
+C140,"1,3-프로판디올"
+C140,"1,3-Propanediol"
+C141,카벤다짐
+C141,Carbendazim
+C142,나이트로메탄
+C142,Nitromethane
+C142,니트로메탄
+C143,붕소산 사나트륨염
+C144,벤지딘
+C144,Benzidine
+C145,"4,4'-메틸렌비스(2-클로로아닐린)"
+C145,"4,4'-Methylenebis(2-chloroaniline)"
+C145,MOCA
+C145,"4,4’-메틸렌비스(2-클로로아닐린)"
+C146,4-메톡시벤질알코올
+C146,4-Methoxybenzyl alcohol
+C146,아니스알코올
+C147,수산화칼슘
+C147,Calcium hydroxide
+C148,트리나트륨 에틸렌디아민 테트라아세트산
+C148,Trisodium ethylenediaminetetraacetate
+C148,EDTA trisodium
+C148,"에틸렌디아민테트라아세트산, 삼나트륨염"
+C149,피레트럼
+C149,Pyrethrum
+C149,제충국 추출물
+C150,알파-피넨
+C150,Alpha-pinene
+C151,다이페닐 에테르
+C151,Diphenyl ether
+C151,디페닐 에테르
+C152,아세트산 비닐
+C152,Vinyl acetate
+C152,초산비닐
+C153,트라이사이클로데세닐 아세테이트
+C153,Tricyclodecenyl acetate
+C153,트라이사이클로 데세닐 아세테이트
+C154,탄산칼슘
+C154,Calcium carbonate
+C155,산화칼슘
+C155,Calcium oxide
+C155,생석회
+C072,EDTA tetrasodium
+C068,이산화염소(6)
+C006,염화 벤잘코늄류(11)
+C048,2-옥틸-3(2H) -이소티아졸론(OIT)
+C156,다이프로필렌글리콜메틸에테르
+C156,Dipropylene glycol methyl ether
+C156,DPGME
+C156,다이프로필렌 글리콜메틸에테르
+C157,트리에틸렌글리콜
+C157,Triethylene glycol
+C157,TEG
+C157,트리에틸렌 글리콜
+C158,탄산나트륨
+C158,Sodium carbonate
+C159,6가 크로뮴
+C159,Hexavalent chromium
+C159,Cr(VI)
+C159,6가 크롬
+C160,아조염료에서 유래된 특정 방향족 아민류
+C160,아조염료에서 유래된 특정 방향족 아민류(2)
+C018,미세플라스틱(3)
+C006,BAC
+C006,염화벤잘코늄류(8)
+C068,이산화염소(9)
+C006,염화벤잘코늄류(4)
+C068,이산화염소(5)
+C161,트리부틸주석산화물
+C161,Tributyltin oxide
+C161,TBTO
+C161,비스(트리부틸주석)산화물
+C162,삼산화안티몬
+C162,Antimony trioxide
+C162,산화안티몬(III)
+C163,메틸메타크릴레이트
+C163,Methyl methacrylate
+C163,MMA
+C164,디부틸 프탈레이트
+C164,Dibutyl phthalate
+C164,DBP
+C164,디부틸프탈레이트
+C165,무수 크롬산
+C165,Chromium trioxide
+C165,삼산화크롬
+C165,크롬산 무수물
+C166,중크롬산나트륨
+C166,Sodium dichromate
+C166,다이크롬산나트륨
+C167,나트륨 펜타클로로페네이트
+C167,Sodium pentachlorophenate
+C167,펜타클로로페놀 나트륨염
+C168,수은
+C168,Mercury
+C169,에틸벤젠
+C169,Ethylbenzene
+C170,(1-메틸에틸)벤젠
+C170,(1-Methylethyl)benzene
+C170,아이소프로필벤젠
+C170,큐멘
+C171,질산은
+C171,Silver nitrate
+C172,옥타데실디메틸(3-트리하이드록시실일프로필)암모늄 클로라이드
+C172,Octadecyldimethyl(3-trihydroxysilylpropyl)ammonium chloride
+C172,OTPA
+C172,"옥타데실디메틸(3-트리하이드록시실일프로필)암모늄 클로라이드 (Octadecyldimethyl(3-trihydroxysilyl propyl)ammonium chloride, OTPA)"
+C015,납 및 그 화합물(2)
+C032,메탄올(3)
+C173,다이메틸푸마레이트
+C173,Dimethyl fumarate
+C173,DMF
+C173,디메틸푸마레이트
+C173,다이메틸푸마레이트(2)
+C174,소듐라우레스설페이트
+C174,Sodium laureth sulfate
+C174,SLES
+C174,소듐라우레스설페이트 (Sodium Laureth Sulfate; SLES)
+C175,디에틸렌글리콜
+C175,Diethylene glycol
+C175,DEG
+C176,리날로올
+C176,Linalool
+C176,리날룰
+C177,디에틸렌글리콜 모노뷰틸 에테르
+C177,Diethylene glycol monobutyl ether
+C177,디에틸렌 글리콜 모노뷰틸 에테르
+C178,차아염소산
+C178,Hypochlorous acid
+C179,유효염소
+C179,Available chlorine
+C179,유효염소(7)
+C180,아연
+C180,Zinc
+C181,5-나이트로-o-톨루이딘
+C181,5-Nitro-o-toluidine
+C181,5-나이트로-o-톨루딘
+C182,o-아니시딘
+C182,o-Anisidine
+C183,벤조[a]피렌
+C183,Benzo[a]pyrene
+C184,"톨루엔-2,4-디아민"
+C184,"Toluene-2,4-diamine"
+C185,"3,3'-디클로로벤지딘"
+C185,"3,3'-Dichlorobenzidine"
+C186,p-크레시딘
+C186,p-Cresidine
+C187,아조염료
+C187,Azo dyes

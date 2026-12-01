@@ -1,0 +1,188 @@
+﻿chemical_id,standard_name,english_name,abbreviation,substance_type
+C001,폴리헥사메틸렌구아니딘,Polyhexamethylene guanidine,PHMG,단일물질
+C002,염화에톡시에틸구아니딘,,PGH,불확실
+C003,폴리(헥사메틸렌비구아니드)하이드로클로라이드,Poly(hexamethylene biguanide) hydrochloride,PHMB,단일물질
+C004,메틸이소티아졸리논,Methylisothiazolinone,MIT,단일물질
+C005,5-클로로메틸이소티아졸리논,5-Chloro-2-methylisothiazolin-3-one,CMIT,단일물질
+C006,염화벤잘코늄류,Benzalkonium chlorides,,물질군
+C007,이염화이소시아눌산나트륨,Sodium dichloroisocyanurate,NaDCC,단일물질
+C008,잔류성오염물질,,,물질군
+C009,차아염소산류,,,물질군
+C010,비소 및 그 화합물,Arsenic and its compounds,,물질군
+C011,테트라클로로에틸렌,Tetrachloroethylene,,단일물질
+C012,트리클로로에틸렌,Trichloroethylene,,단일물질
+C013,염화비닐,Vinyl chloride,,단일물질
+C014,디클로로메탄,Dichloromethane,,단일물질
+C015,납 및 그 화합물,Lead and its compounds,,물질군
+C016,브롬화에틸,Ethyl bromide,,단일물질
+C017,노닐페놀류,Nonylphenols,,물질군
+C018,미세플라스틱,Microplastics,,물질군
+C019,"1,3-부타디엔","1,3-Butadiene",,단일물질
+C020,폼알데하이드,Formaldehyde,,단일물질
+C021,벤젠,Benzene,,단일물질
+C022,염산,Hydrochloric acid,,단일물질
+C023,황산,Sulfuric acid,,단일물질
+C024,수산화나트륨,Sodium hydroxide,,단일물질
+C025,수산화칼륨,Potassium hydroxide,,단일물질
+C026,"1,2-디클로로프로판","1,2-Dichloropropane",,단일물질
+C027,1-메톡시-2-프로판올,1-Methoxy-2-propanol,,단일물질
+C028,산화세륨,Cerium oxide,,불확실
+C029,다이에탄올아민,Diethanolamine,DEA,단일물질
+C030,프로필렌글리콜,Propylene glycol,,단일물질
+C031,개미산,Formic acid,,단일물질
+C032,메탄올,Methanol,,단일물질
+C033,2-프로판올,2-Propanol,IPA,단일물질
+C034,아세톤,Acetone,,단일물질
+C035,나프탈렌,Naphthalene,,단일물질
+C036,벤질알코올,Benzyl alcohol,,단일물질
+C037,에틸렌글리콜,Ethylene glycol,,단일물질
+C038,글루타르알데하이드,Glutaraldehyde,,단일물질
+C039,살리실산메틸,Methyl salicylate,,단일물질
+C040,벤조산벤질,Benzyl benzoate,,단일물질
+C041,모노에탄올아민,Monoethanolamine,MEA,단일물질
+C042,o-자일렌,o-Xylene,,단일물질
+C043,m-자일렌,m-Xylene,,단일물질
+C044,p-자일렌,p-Xylene,,단일물질
+C045,"1,2-벤즈이소티아졸-3(2H)-온","1,2-Benzisothiazol-3(2H)-one",BIT,단일물질
+C046,트리클로산,Triclosan,,단일물질
+C047,염화디데실디메틸암모늄,Didecyldimethylammonium chloride,DDAC,단일물질
+C048,2-옥틸-3(2H)-이소티아졸론,2-Octyl-3(2H)-isothiazolone,OIT,단일물질
+C049,다이프로필렌글리콜메틸에테르,Dipropylene glycol methyl ether,DPM,단일물질
+C050,2-부톡시에탄올,2-Butoxyethanol,,단일물질
+C051,에탄올,Ethanol,,단일물질
+C052,3-요오드-2-프로핀일 뷰틸 카바민산,Iodopropynyl butylcarbamate,IPBC,단일물질
+C053,펜에탄올,Phenethyl alcohol,,단일물질
+C054,"2,6-다이-터트-뷰틸-p-크레졸","2,6-Di-tert-butyl-p-cresol",BHT,단일물질
+C055,트리에탄올아민,Triethanolamine,TEA,단일물질
+C056,과산화수소,Hydrogen peroxide,,단일물질
+C057,모르폴린,Morpholine,,단일물질
+C058,에틸렌다이아민테트라아세트산,Ethylenediaminetetraacetic acid,EDTA,단일물질
+C059,글리옥살,Glyoxal,,단일물질
+C060,산화에틸렌,Ethylene oxide,,단일물질
+C061,벤조산,Benzoic acid,,단일물질
+C062,플루오르화 수소,Hydrogen fluoride,HF,단일물질
+C063,소듐 피리싸이온,Sodium pyrithione,,단일물질
+C064,아연 피리싸이온,Zinc pyrithione,ZPT,단일물질
+C065,클로로벤젠,Chlorobenzene,,단일물질
+C066,2-메톡시에탄올,2-Methoxyethanol,,단일물질
+C067,아크릴산,Acrylic acid,,단일물질
+C068,이산화염소,Chlorine dioxide,,단일물질
+C069,디아졸리디닐우레아,Diazolidinyl urea,,단일물질
+C070,브로노폴,Bronopol,,단일물질
+C071,글리세롤,Glycerol,,단일물질
+C072,"에틸렌디아민테트라아세트산, 사나트륨염",Tetrasodium ethylenediaminetetraacetate,EDTA-4Na,단일물질
+C073,살리실산,Salicylic acid,,단일물질
+C074,구연산,Citric acid,,단일물질
+C075,메틸파라벤,Methylparaben,,단일물질
+C076,염화헥사데실트리메틸암모늄,Hexadecyltrimethylammonium chloride,CTAC,단일물질
+C077,탄산수소나트륨,Sodium bicarbonate,,단일물질
+C078,디에틸렌 글라이콜 모노-N-뷰틸 에테르,Diethylene glycol monobutyl ether,,단일물질
+C079,붕사,Borax,,단일물질
+C080,제올라이트,Zeolites,,물질군
+C081,"N1-(3-아미노프로필)-N1-도데실-1,3-프로판디아민","N1-(3-Aminopropyl)-N1-dodecylpropane-1,3-diamine",,단일물질
+C082,염화디옥틸다이메틸암모늄,Dioctyldimethylammonium chloride,,단일물질
+C083,이산화규소,Silicon dioxide,,단일물질
+C084,아질산나트륨,Sodium nitrite,,단일물질
+C085,인산,Phosphoric acid,,단일물질
+C086,구리 및 그 화합물,Copper and its compounds,,물질군
+C087,은 및 그 화합물,Silver and its compounds,,물질군
+C088,"2,2-디브로모-3-니트릴로프로피온아미드","2,2-Dibromo-3-nitrilopropionamide",DBNPA,단일물질
+C089,이산화티타늄,Titanium dioxide,,단일물질
+C090,다이프로필렌 글리콜 노말-부틸 에테르,Dipropylene glycol n-butyl ether,DPnB,단일물질
+C091,3-메톡시-3-메틸-1-부탄올,3-Methoxy-3-methyl-1-butanol,MMB,단일물질
+C092,산화아연,Zinc oxide,,단일물질
+C093,메틸피롤리디논,,,불확실
+C094,제라니올,Geraniol,,단일물질
+C095,전인산염,,,기준지표
+C096,머스크 케톤,Musk ketone,,단일물질
+C097,"1,2-이염화에탄","1,2-Dichloroethane",,단일물질
+C098,테트라아세틸에틸렌다이아민,Tetraacetylethylenediamine,TAED,단일물질
+C099,카드뮴 및 그 화합물,Cadmium and its compounds,,물질군
+C100,수은 및 그 화합물,Mercury and its compounds,,물질군
+C101,알킬페놀에톡실레이트계,Alkylphenol ethoxylates,APEOs,물질군
+C102,알킬페놀계,Alkylphenols,,물질군
+C103,디알킬(C12-C18)디메틸염화암모늄계,Dialkyl(C12-C18)dimethylammonium chlorides,,물질군
+C104,형광증백제,Fluorescent whitening agents,,물질군
+C105,파라벤류,Parabens,,물질군
+C106,2-페녹시에탄올,2-Phenoxyethanol,,단일물질
+C107,리모넨,Limonene,,단일물질
+C108,"1,4-다이옥세인","1,4-Dioxane",,단일물질
+C109,프로피온알데하이드,Propionaldehyde,,단일물질
+C110,트리페닐주석화합물,Triphenyltin compounds,TPT,물질군
+C111,트리부틸주석화합물,Tributyltin compounds,TBT,물질군
+C112,디메틸포름아미드,Dimethylformamide,DMF,단일물질
+C113,아세트알데하이드,Acetaldehyde,,단일물질
+C114,망간 및 그 화합물,Manganese and its compounds,,물질군
+C115,지르코늄 및 그 화합물,Zirconium and its compounds,,물질군
+C116,비스(2-에틸헥실)프탈레이트,Bis(2-ethylhexyl) phthalate,DEHP,단일물질
+C117,프로필알코올,Propyl alcohol,,불확실
+C118,1-헥사데칸올,1-Hexadecanol,,단일물질
+C119,2-(2-메톡시에톡시)에탄올,2-(2-Methoxyethoxy)ethanol,,단일물질
+C120,"1,4-디클로로벤젠","1,4-Dichlorobenzene",,단일물질
+C121,니켈 및 그 화합물,Nickel and its compounds,,물질군
+C122,디부틸프탈레이트,Dibutyl phthalate,DBP,단일물질
+C123,프로피코나졸,Propiconazole,,단일물질
+C124,알파-아이소메틸아이오논,Alpha-isomethyl ionone,,단일물질
+C125,부틸페닐메틸프로피오날,Butylphenyl methylpropional,,단일물질
+C126,퍼메트린,Permethrin,,단일물질
+C127,톨루엔 디이소시안산,Toluene diisocyanate,TDI,물질군
+C128,유기수은화합물,Organomercury compounds,,물질군
+C129,아크릴로니트릴,Acrylonitrile,,단일물질
+C130,클로로포름,Chloroform,,단일물질
+C131,톨루엔,Toluene,,단일물질
+C132,하이드로퀴논,Hydroquinone,,단일물질
+C133,에피클로로히드린,Epichlorohydrin,,단일물질
+C134,알루미늄 및 그 화합물,Aluminium and its compounds,,물질군
+C135,프로필렌글리콜메틸에테르아세테이트,Propylene glycol methyl ether acetate,PGMEA,물질군
+C136,1-도데칸올,1-Dodecanol,,단일물질
+C137,"1,2,4-트라이메틸벤젠","1,2,4-Trimethylbenzene",,단일물질
+C138,"1,3,5-트라이메틸벤젠","1,3,5-Trimethylbenzene",,단일물질
+C139,리튬 및 그 화합물,Lithium and its compounds,,물질군
+C140,"1,3-프로판디올","1,3-Propanediol",,단일물질
+C141,카벤다짐,Carbendazim,,단일물질
+C142,나이트로메탄,Nitromethane,,단일물질
+C143,붕소산 사나트륨염,,,불확실
+C144,벤지딘,Benzidine,,단일물질
+C145,"4,4'-메틸렌비스(2-클로로아닐린)","4,4'-Methylenebis(2-chloroaniline)",MOCA,단일물질
+C146,4-메톡시벤질알코올,4-Methoxybenzyl alcohol,,단일물질
+C147,수산화칼슘,Calcium hydroxide,,단일물질
+C148,트리나트륨 에틸렌디아민 테트라아세트산,Trisodium ethylenediaminetetraacetate,EDTA trisodium,단일물질
+C149,피레트럼,Pyrethrum,,혼합물
+C150,알파-피넨,Alpha-pinene,,단일물질
+C151,다이페닐 에테르,Diphenyl ether,,단일물질
+C152,아세트산 비닐,Vinyl acetate,,단일물질
+C153,트라이사이클로데세닐 아세테이트,Tricyclodecenyl acetate,,불확실
+C154,탄산칼슘,Calcium carbonate,,단일물질
+C155,산화칼슘,Calcium oxide,,단일물질
+C156,다이프로필렌글리콜메틸에테르,Dipropylene glycol methyl ether,DPGME,불확실
+C157,트리에틸렌글리콜,Triethylene glycol,TEG,단일물질
+C158,탄산나트륨,Sodium carbonate,,단일물질
+C159,6가 크로뮴,Hexavalent chromium,Cr(VI),물질군
+C160,아조염료에서 유래된 특정 방향족 아민류,,,물질군
+C161,트리부틸주석산화물,Tributyltin oxide,TBTO,단일물질
+C162,삼산화안티몬,Antimony trioxide,,단일물질
+C163,메틸메타크릴레이트,Methyl methacrylate,MMA,단일물질
+C164,디부틸 프탈레이트,Dibutyl phthalate,DBP,단일물질
+C165,무수 크롬산,Chromium trioxide,,단일물질
+C166,중크롬산나트륨,Sodium dichromate,,단일물질
+C167,나트륨 펜타클로로페네이트,Sodium pentachlorophenate,,단일물질
+C168,수은,Mercury,,단일물질
+C169,에틸벤젠,Ethylbenzene,,단일물질
+C170,(1-메틸에틸)벤젠,(1-Methylethyl)benzene,,단일물질
+C171,질산은,Silver nitrate,,단일물질
+C172,옥타데실디메틸(3-트리하이드록시실일프로필)암모늄 클로라이드,Octadecyldimethyl(3-trihydroxysilylpropyl)ammonium chloride,OTPA,단일물질
+C173,다이메틸푸마레이트,Dimethyl fumarate,DMF,단일물질
+C174,소듐라우레스설페이트,Sodium laureth sulfate,SLES,물질군
+C175,디에틸렌글리콜,Diethylene glycol,DEG,단일물질
+C176,리날로올,Linalool,,단일물질
+C177,디에틸렌글리콜 모노뷰틸 에테르,Diethylene glycol monobutyl ether,,불확실
+C178,차아염소산,Hypochlorous acid,,단일물질
+C179,유효염소,Available chlorine,,기준지표
+C180,아연,Zinc,,단일물질
+C181,5-나이트로-o-톨루이딘,5-Nitro-o-toluidine,,단일물질
+C182,o-아니시딘,o-Anisidine,,단일물질
+C183,벤조[a]피렌,Benzo[a]pyrene,,단일물질
+C184,"톨루엔-2,4-디아민","Toluene-2,4-diamine",,단일물질
+C185,"3,3'-디클로로벤지딘","3,3'-Dichlorobenzidine",,단일물질
+C186,p-크레시딘,p-Cresidine,,단일물질
+C187,아조염료,Azo dyes,,물질군
