@@ -190,3 +190,23 @@ def violation_detail(records, vtype_col):
         "blank": count_yes(sub, ACTION_BLANK),
         "details": details,
     }
+
+
+def item_counts(records, top=None):
+    """품목(중분류)별 기록 수 표 ('구분'·'건수'). 많은 순.
+    '방향제 | 탈취제' 같은 복수 품목 기록은 각 품목에 한 번씩 셉니다."""
+    items = records["type_list"].explode()
+    items = items[items.fillna("").str.strip() != ""]
+    table = items.value_counts().rename_axis("구분").reset_index(name="건수")
+    return table.head(top) if top else table
+
+
+def overlaps_by_id(chemical_table, user_ids):
+    """위반 물질 목록 중 '내 성분과 연결된 물질'을 찾습니다. (4단계부터: 이름이 아니라 물질 ID로 비교)
+    chemical_table : chemical_counts() 의 표 ('물질명' 열)
+    user_ids       : 성분표에서 자동 연결된 물질 ID 집합 (matching.linked_ids)
+    → 위반 물질명 목록 (그래프 순서대로)"""
+    import matching   # 필요할 때만 불러옴
+    if not user_ids:
+        return []
+    return [name for name in chemical_table["물질명"] if matching.ids_for(name) & set(user_ids)]

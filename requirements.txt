@@ -1,3 +1,5 @@
 streamlit>=1.42
 pandas
 altair>=5
+openai
+pdfplumber

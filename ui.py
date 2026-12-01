@@ -156,6 +156,77 @@ section[data-testid="stSidebar"] {{ background: #FFFFFF; border-right: 1px solid
 .pick-sum .big {{ font-size:1.6rem; font-weight:800; color:{DARK}; }}
 .pick-sum .sub {{ font-size:0.92rem; font-weight:600; color:{SUBTEXT}; }}
 
+/* ---- 기준 대조표 (성분 확인 화면) ---- */
+.chips {{ display:flex; flex-wrap:wrap; gap:8px; align-items:center; font-weight:600; color:{TEXT};
+          margin-bottom: 12px; }}
+.chip {{ display:inline-block; border-radius:999px; padding: 3px 10px; font-size:0.84rem; font-weight:700;
+         white-space:nowrap; }}
+.chip b {{ margin-left:4px; }}
+.s-match {{ background:#FDF0DC; color:#8A4B00; border:1px solid #F0C98A; }}   /* 등재 물질 일치: 주황 계열 */
+.s-check {{ background:#E5EEF9; color:#1E4E8C; border:1px solid #B5CBEA; }}   /* 확인 필요: 파랑 계열 */
+.s-none  {{ background:#F0F2F1; color:#4A5552; border:1px solid #D3DAD7; }}   /* 일치 항목 없음: 회색 */
+.note-box.warn {{ background:#FFF7E8; border:1px solid #F3DDB0; margin-bottom:8px; }}
+.cmp-wrap {{ overflow-x:auto; margin-top: 6px; }}
+.cmp {{ width:100%; min-width: 720px; border-collapse: collapse; table-layout: fixed; }}
+.cmp th {{ text-align:left; font-size:0.85rem; color:{SUBTEXT}; font-weight:700; padding: 8px 8px;
+           border-bottom: 2px solid {LINE}; background:#F7FAF8; }}
+.cmp td {{ padding: 11px 8px; border-bottom: 1px solid {LINE}; vertical-align: top; font-size:0.93rem;
+           color:{TEXT}; font-weight:500; line-height:1.5; }}
+.cmp td.num, .cmp th.num {{ text-align:right; white-space:nowrap; }}
+.cmp .chip {{ white-space: normal; text-align:center; }}
+.cmp ul {{ margin: 0; padding-left: 1.1em; }}
+.cmp li {{ font-size:0.88rem; margin-bottom: 3px; }}
+.cmp .sub, .legend .sub {{ color:{SUBTEXT}; font-size:0.82rem; font-weight:500; }}
+.legend {{ margin-top: 14px; display:flex; flex-direction:column; gap:6px; font-size:0.9rem; color:{TEXT}; }}
+
+/* ---- ④ 스크리닝 결과 묶음 ---- */
+.grp {{ border-left: 5px solid {LINE}; padding-left: 12px; margin: 4px 0 10px; }}
+.grp.a {{ border-color: #D98A2B; }}
+.grp.b {{ border-color: #4A7BC0; }}
+.grp .g-title {{ font-size:1.15rem; font-weight:800; color:{TEXT}; }}
+.grp .g-desc {{ font-size:0.9rem; font-weight:500; color:{SUBTEXT}; margin-top:2px; line-height:1.55; }}
+/* ---- ⑤ 메일에 들어가는 내용 (항목 | 내용 표, 메일 본문과 같은 모양) ---- */
+.kv-title {{ font-weight:800; color:{PRIMARY}; font-size:0.92rem; margin: 4px 0 6px; }}
+.kv {{ width:100%; border-collapse: collapse; margin-bottom: 14px; table-layout: fixed; }}
+.kv th {{ width: 130px; text-align:left; vertical-align: top; background:#EAF1EE; color:{TEXT};
+          font-weight:700; font-size:0.88rem; padding: 7px 10px; border:1px solid {LINE}; }}
+.kv td {{ padding: 7px 10px; border:1px solid {LINE}; font-size:0.92rem; color:{TEXT};
+          font-weight:500; line-height:1.5; word-break: keep-all; overflow-wrap: anywhere; }}
+.kv-note {{ color:{SUBTEXT}; font-size:0.84rem; margin: 2px 0; }}
+
+.res {{ width:100%; border-collapse: collapse; }}
+.res td {{ padding: 10px 6px; border-bottom: 1px solid {LINE}; vertical-align: top; font-size:0.95rem;
+           color:{TEXT}; font-weight:500; line-height:1.5; }}
+.res td.name {{ width: 34%; font-weight:700; }}
+.res .sub {{ color:{SUBTEXT}; font-size:0.85rem; font-weight:500; }}
+.rule {{ display:inline-block; margin: 0 6px 4px 0; padding: 2px 8px; border-radius:6px;
+         background:#F4F7F5; border:1px solid {LINE}; font-size:0.85rem; font-weight:600; }}
+.rule b {{ color:{DARK}; }}
+.both {{ display:inline-block; margin-top:2px; font-size:0.85rem; font-weight:700; color:#8A4B00; }}
+
+/* ---- ④ 함유금지·함량제한 칸 ---- */
+.grp.ban {{ border-color: #C8323C; margin-top: 14px; }}
+.grp.limit {{ border-color: #D98A2B; margin-top: 18px; }}
+.s-ban {{ background:#FDE8EA; color:#A8222C; border:1px solid #F2B8BE; }}
+.s-limit {{ background:#FDF0DC; color:#8A4B00; border:1px solid #F0C98A; }}
+.srow {{ padding: 6px 0 4px; }}
+.srow .sname {{ font-size:1.02rem; font-weight:800; color:{TEXT}; margin-right:8px; }}
+.srow .sub {{ color:{SUBTEXT}; font-size:0.86rem; font-weight:500; margin-top:2px; }}
+
+/* ---- 상담 단계 표시줄 ---- */
+.steps {{ display:flex; flex-wrap:wrap; gap:6px; margin: 2px 0 16px; }}
+.step {{ flex: 1 1 140px; border-radius:10px; padding: 8px 12px; font-size:0.9rem; font-weight:700;
+         border:1px solid {LINE}; background:#FFFFFF; color:{SUBTEXT}; }}
+.step.done {{ background:#E6F2EE; color:{PRIMARY}; border-color:#BFDCD3; }}
+.step.now {{ background:{PRIMARY}; color:#FFFFFF; border-color:{PRIMARY}; }}
+
+/* ---- '내 서류 기준' 화면의 배너: 과거 통계 배너(짙은 초록)와 다르게 흰 바탕 ---- */
+.banner.mine {{ background:#FFFFFF; border: 2px solid {PRIMARY}; }}
+.banner.mine .path {{ color:{PRIMARY}; }}
+.banner.mine .title {{ color:{DARK}; }}
+.banner .desc {{ color:#E3EEEB; font-weight:500; font-size:0.98rem; margin-top:8px; }}
+.banner.mine .desc {{ color:{SUBTEXT}; }}
+
 @media (max-width: 760px) {{
   .hero {{ flex-direction: column; }}
   .hero-text {{ padding: 32px 26px; }}
@@ -192,6 +263,17 @@ def image_data_uri(filename):
     return f"data:{mime};base64,{data}"
 
 
+def stepper(page):
+    """상담 화면 위의 단계 표시줄: 지난 단계(연한 초록) / 현재 단계(진한 초록) / 남은 단계(흰색)"""
+    from common import CONSULT_STEPS, step_index   # 화면 목록은 common.py 한 곳에서 관리
+    now = step_index(page)
+    cells = ""
+    for i, (label, _) in enumerate(CONSULT_STEPS):
+        state = "now" if i == now else ("done" if now is not None and i < now else "")
+        cells += f'<div class="step {state}">{label}</div>'
+    html(f'<div class="steps">{cells}</div>')
+
+
 def card(key):
     """흰색 카드 상자. 사용법: with ui.card("이름"): ..."""
     return st.container(key=f"card_{key}")
@@ -221,13 +303,15 @@ def pct(part, whole):
 
 
 def stat_cards(items, foot=None):
-    """핵심 지표 카드 한 줄. items = [(제목, 숫자, 아래 설명), ...]  첫 칸은 강조"""
-    cells = "".join(
-        f'<div class="stat{" main" if i == 0 else ""}"><div class="label">{label}</div>'
-        f'<div class="value">{value:,}<small>건</small></div>'
-        f'<div class="note">{note}</div></div>'
-        for i, (label, value, note) in enumerate(items)
-    )
+    """핵심 지표 카드 한 줄. items = [(제목, 숫자, 아래 설명), ...]  첫 칸은 강조
+    단위가 '건'이 아니면 네 번째 값으로 적습니다. 예) ("품목 수", 33, "중분류 기준", "개")"""
+    cells = ""
+    for i, item in enumerate(items):
+        label, value, note = item[:3]
+        unit = item[3] if len(item) > 3 else "건"
+        cells += (f'<div class="stat{" main" if i == 0 else ""}"><div class="label">{label}</div>'
+                  f'<div class="value">{value:,}<small>{unit}</small></div>'
+                  f'<div class="note">{note}</div></div>')
     html(f'<div class="stats">{cells}</div>' + (f'<div class="stats-foot">{foot}</div>' if foot else ""))
 
 
@@ -307,3 +391,11 @@ def heatmap(table, height=CHART_HEIGHT):
         color=alt.condition(f"datum.count > {threshold}", alt.value("#FFFFFF"), alt.value(TEXT)))
     chart = alt.layer(rects, text).properties(height=height)
     st.altair_chart(finish_chart(chart), use_container_width=True, theme=None)
+
+
+def kv_table(title, rows):
+    """'항목 | 내용' 표 (⑤ 메일 미리보기용). rows = [(항목, 내용), ...] — 내용의 줄바꿈은 그대로 보여줌"""
+    from html import escape
+    body = "".join(f"<tr><th>{escape(str(k))}</th><td>{escape(str(v)).replace(chr(10), '<br>')}</td></tr>"
+                   for k, v in rows)
+    html(f'<div class="kv-title">{escape(title)}</div><table class="kv">{body}</table>')
