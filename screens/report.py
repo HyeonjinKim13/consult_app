@@ -22,23 +22,23 @@ import pandas as pd
 import streamlit as st
 
 import analysis
+import standards
 import ui
-from common import NOTICE, breadcrumb, go_to
+from common import NOTICE, breadcrumb, go_to, require_item
 
-LABEL_OVERLAP = "제출 성분과 같은 이름"
+LABEL_OVERLAP = "내 성분과 연결된 물질"
 LABEL_OTHER = "그 밖의 물질"
 pct = ui.pct
 
 
 def render():
     breadcrumb("report")
+    ui.stepper("report")
+    if not require_item():          # 품목이 없으면 안내만 보여주고 멈춤
+        return
 
     group = st.session_state.selected_group
     item = st.session_state.selected_type
-    if not item:
-        st.warning("아직 품목이 선택되지 않았습니다.")
-        st.button("품목 선택하러 가기", on_click=go_to, args=("select",))
-        return
 
     records = analysis.filter_item(item)   # 이 품목의 위반 기록만
     total = len(records)
@@ -46,15 +46,17 @@ def render():
     # ---------- 배너 + 안내 ----------
     ui.html(f"""
     <div class="banner">
-      <div class="path">{group}  ›  {item}</div>
-      <div class="title">{item} 위반·조치 분석</div>
+      <div class="path">과거 위반사례 · 공개된 기록 · {group}  ›  {item}</div>
+      <div class="title">{item} 과거 위반사례</div>
+      <div class="desc">같은 품목에서 과거에 기록된 위반유형·물질·행정조치예요. 우리 제품에 대한 판정이 아닙니다.</div>
     </div>""")
     note_col, btn_col = st.columns([5, 1], vertical_alignment="center")
     note_col.markdown(f'<div class="note-box">{NOTICE.replace("**", "")}</div>', unsafe_allow_html=True)
-    btn_col.button("품목 변경", on_click=go_to, args=("select",), use_container_width=True)
+    btn_col.button("품목 변경", on_click=go_to, args=("product",), use_container_width=True)
 
     if total == 0:
         ui.empty("데이터 없음 — 이 품목의 위반 기록이 데이터에 없습니다.")
+        draw_next_buttons()
         return
 
     # ---------- 핵심 지표 (분모는 모두 전체 기록 수) ----------
@@ -116,31 +118,6 @@ def render():
     ui.section("위반유형별 세부내용", "위반유형을 고르면 아래 숫자가 모두 그 유형의 기록만 기준으로 바뀌어요.")
     draw_violation_detail(records)
 
-    # ---------- 제출 성분 (사용자 서류 — 위 통계와 구분) ----------
-    ui.section("제출한 성분명세서 기재 정보", "서류에 기재된 값이에요. 위의 과거 위반 통계와는 별개의 정보입니다.")
-    with ui.card("submitted"):
-        ingredients = st.session_state.ingredients
-        if ingredients is None or ingredients.empty:
-            ui.empty("품목을 직접 선택한 경우 제출 성분이 없어 이 부분은 비어 있어요.")
-        else:
-            st.dataframe(ingredients, use_container_width=True, hide_index=True)
-            st.caption("서류에 없는 물질이나 불순물은 확인 범위에 포함되지 않습니다. "
-                       "품목 기준표 대조는 3단계에서 추가됩니다.")
-            st.button("기재 정보 수정", on_click=go_to, args=("review",))
-
-    # ---------- 상담으로 이어가기 ----------
-    ui.section("무엇을 상담하고 싶으신가요?")
-    d1, d2 = st.columns(2, gap="medium")
-    with d1:
-        with ui.card("go_testing"):
-            ui.card_header("시험분석·적합확인 상담", "품목·제형별 시험항목과 적합확인 준비 서류를 문의해요.")
-            st.button("시험분석 상담하기", type="primary", on_click=go_to, args=("testing",))
-    with d2:
-        with ui.card("go_label"):
-            ui.card_header("표시기준 컨설팅",
-                           f"이 품목의 표시기준 위반 {label:,}건. 출시 전 라벨·포장 표시사항을 문의해요.")
-            st.button("표시기준 상담하기", on_click=go_to, args=("label",))
-
     with st.expander("집계 기준과 데이터 범위"):
         st.markdown(
             "- 출처: 생활화학제품 위반제품 공개 자료를 정리한 `violations.csv` (1행 = 위반제품 1개)\n"
@@ -149,6 +126,18 @@ def render():
             "- 세부 사유는 데이터에 세부 분류가 있는 '안전기준 위반', '확인·신고 등 미이행'에만 있습니다.\n"
             "- 숫자는 과거 기록의 빈도이며, 특정 제품의 위반 여부나 법적 적합 여부를 뜻하지 않습니다."
         )
+
+    draw_next_buttons()
+
+
+def draw_next_buttons():
+    """화면 맨 아래 이동 버튼: 이전 단계 / 다음 단계 / 성분 없이 상담"""
+    st.write("")
+    b1, b2, b3 = st.columns([1, 2, 1])
+    b1.button("← 품목 정보", on_click=go_to, args=("product",), use_container_width=True)
+    b2.button("다음: 우리 제품 성분 입력", type="primary", on_click=go_to, args=("ingredients",),
+              use_container_width=True)
+    b3.button("성분 없이 상담으로", on_click=go_to, args=("testing",), use_container_width=True)
 
 
 # ======================================================================
@@ -206,8 +195,17 @@ def prepare_chemicals(records):
     chem_table, chem_records = analysis.chemical_counts(records)
     if chem_table.empty:
         return None, [], 0
-    names = analysis.submitted_names(st.session_state.ingredients)
-    overlaps = analysis.find_overlaps(chem_table, names)
+    # ④ 성분 확인 결과의 함유금지·함량제한 물질과 같은 물질만 강조 (ID 기준, '아니에요' 제외·'예' 포함)
+    user_ids = set()
+    if st.session_state.ingredients is not None:
+        try:
+            organized = standards.organize(st.session_state.ingredients, st.session_state.selected_type,
+                                           st.session_state.typo_answers, st.session_state.link_excluded,
+                                           use_ai=True)
+            user_ids = standards.highlight_ids(organized)
+        except FileNotFoundError:
+            pass
+    overlaps = analysis.overlaps_by_id(chem_table, user_ids)
     # 상위 10개 + 겹치는 물질은 순위와 상관없이 포함
     top = chem_table.head(10)
     extra = chem_table[chem_table["물질명"].isin(overlaps) & ~chem_table["물질명"].isin(top["물질명"])]
@@ -242,7 +240,7 @@ def draw_chemical_chart(data, overlaps, chem_records, item, pick_key):
 
     if overlaps:
         badges = " ".join(f'{n}<span class="badge">내 성분</span>' for n in overlaps)
-        ui.html(f'<div class="overlap">제출 성분과 이름이 같은 물질 {len(overlaps)}종 · {badges}</div>')
+        ui.html(f'<div class="overlap">내 성분과 연결된 물질 {len(overlaps)}종 · {badges}</div>')
 
     # 현재 선택된 물질만 진하게 (선택값은 session_state 하나로 관리)
     data = data.copy()
@@ -262,7 +260,7 @@ def draw_chemical_chart(data, overlaps, chem_records, item, pick_key):
 
     st.altair_chart(ui.finish_chart(chart), use_container_width=True, theme=None, key=chart_key,
                     on_select=lambda: on_chem_click(chart_key, pick_key))
-    st.caption("과거 위반사유에 이 이름이 기록된 횟수예요. 제출한 제품이 위반이라는 뜻이 아닙니다.")
+    st.caption("과거 위반사유에 이 물질이 기록된 횟수(과거 기록 빈도)예요. 내 제품이 위반이라는 뜻이 아닙니다.")
 
 
 def draw_chemical_actions(records, data, overlaps, pick_key):
