@@ -1,0 +1,12 @@
+# 기본 색상 (시안의 짙은 초록 톤). 세부 디자인은 ui.py 에 있습니다.
+[theme]
+base = "light"
+primaryColor = "#0E7464"
+backgroundColor = "#F4F6F3"
+secondaryBackgroundColor = "#EAF1EE"
+textColor = "#10241F"
+font = "sans serif"
+
+# 서류 업로드 크기 제한 (MB). 성분명세서·신청서는 보통 1MB 안팎
+[server]
+maxUploadSize = 10
